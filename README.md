@@ -30,17 +30,23 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 
 8.Select the Extrude tool and extend the supporting profile to create the vertical support.
+
 9.Create the upper horizontal portion using the Line tool. Draw the rectangular profile with the required length of 40 mm and thickness of 10 mm.
+
 10,Use the Extrude tool to create the upper portion and join it with the vertical support. 
+
 11.Draw the inclined supporting portion using the Line tool. Connect the upper portion to the base plate and use the Extrude tool to create the inclined support.
 
 <img width="1073" height="688" alt="image" src="https://github.com/user-attachments/assets/07afc561-793c-465e-b72a-9ccf474980f6" />
 
 
+
 12.Select the top surface of the horizontal portion and draw two concentric circles with diameters of 30 mm and 20 mm. 
+
 13. Extrude the circular profile upward by 10 mm to create the cylindrical portion. 
 
 <img width="1122" height="770" alt="image" src="https://github.com/user-attachments/assets/bf9e3439-2a29-4420-8a5a-01628190998c" />
+
 
 
 14.Finally we extrude our project so we can complete this.
