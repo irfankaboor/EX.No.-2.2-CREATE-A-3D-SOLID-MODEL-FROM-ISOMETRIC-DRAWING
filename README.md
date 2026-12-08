@@ -13,8 +13,11 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 ## PROCEDURE
 
+
 1.First we should open the fusion 360,then select new to create a new project.
+
 2.We should select the view as front or top or which view we want.
+
 3.Then click create sketch to start our project.
 
 <img width="1061" height="705" alt="image" src="https://github.com/user-attachments/assets/b4a32f36-638c-416e-96aa-eea85737042d" />
